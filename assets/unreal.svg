@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440">
+<rect width="640" height="440" fill="#dce9ec"/>
+<rect x="68" y="58" width="504" height="324" rx="22" fill="#ffffff" opacity=".8"/>
+<g fill="none" stroke="#24586a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><path d="M259 228h123m-96-30 45-48 21 24m-59 31v-72m0 0h72v37h-72"/></g>
+<text x="320" y="282" fill="#24586a" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="700" font-size="31">Unreal Engine</text>
+<text x="320" y="319" fill="#24586a" text-anchor="middle" font-family="system-ui,sans-serif" font-size="21">Гравитация: пока включена</text>
+</svg>
