@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440">
+<rect width="640" height="440" fill="#f0e2d9"/>
+<rect x="68" y="58" width="504" height="324" rx="22" fill="#ffffff" opacity=".8"/>
+<g fill="none" stroke="#744639" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><path d="m320 127 61 36v68l-61 36-61-36v-68zm-61 36 61 36 61-36m-61 36v68" transform="translate(0 -20)"/></g>
+<text x="320" y="282" fill="#744639" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="700" font-size="31">Blender</text>
+<text x="320" y="319" fill="#744639" text-anchor="middle" font-family="system-ui,sans-serif" font-size="21">Куб ждёт рендера</text>
+</svg>

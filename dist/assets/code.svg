@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440">
+<rect width="640" height="440" fill="#e0e9fb"/>
+<rect x="68" y="58" width="504" height="324" rx="22" fill="#ffffff" opacity=".8"/>
+<g fill="none" stroke="#394b7f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><path d="m284 165-35 33 35 33m72-66 35 33-35 33m-23-83-26 99"/></g>
+<text x="320" y="282" fill="#394b7f" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="700" font-size="31">Небольшие программы</text>
+<text x="320" y="319" fill="#394b7f" text-anchor="middle" font-family="system-ui,sans-serif" font-size="21">Компилятор имеет замечания</text>
+</svg>

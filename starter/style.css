@@ -1,0 +1,4 @@
+body { margin: 0; font-family: system-ui, sans-serif; color: #242424; background: #fff; }
+header, footer { padding: 1rem; background: #eee; }
+main { width: min(94%, 68rem); margin: auto; }
+section { padding: 2rem 0; }
